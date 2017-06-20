@@ -27,6 +27,8 @@ Server will return a stream of json chunks.
       "i_type": instance_type_id,  # could be null if user_id was provided
       "i_id": instance_id,  # could be null if user_id was provided
       "user_id": author_id, # could be null id i_type and i_id where provided
+      "start_date": beginning of the period,
+      "end_data": ending of the period,
       "create_date": comment_create_date,
     },
     {
