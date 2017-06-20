@@ -76,15 +76,17 @@ _Status Code_: 400, 403, 404
 # Update Comment
 
 **Request:**
+```
+  "id", comment_id,  # id of the comment that should be updated,
+```
 ```json
 {
-  "id", comment_id,  # id of the comment that should be updated,
   "user_id": user_id,
   "content": comment_content,
 }
 ```
 ```
-curl -i -X POST -H "Content-Type: application/json" -d "{update_comment_json_data}" http://local.server.com/api/comment/
+curl -i -X POST -H "Content-Type: application/json" -d "{update_comment_json_data}" http://local.server.com/api/comment/{id}/
 ```
 
 **Responses:**
@@ -111,14 +113,16 @@ _Status Code_: 400, 403, 404
 # Delete Comment
 
 **Request:**
+```
+  "id", comment_id,  # id of the comment that should be updated,
+```
 ```json
 {
-  "id", comment_id,  # id of the comment that should be updated,
   "user_id": user_id,
 }
 ```
 ```
-curl -i -X DELETE -H "Content-Type: application/json" -d "{delete_comment_json_data}" http://local.server.com/api/comment/
+curl -i -X DELETE -H "Content-Type: application/json" -d "{delete_comment_json_data}" http://local.server.com/api/comment/{id}/
 ```
 
 **Responses:**
