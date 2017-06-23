@@ -21,8 +21,10 @@ curl -i -X PUT -H "Content-Type: application/json" -d "{creat_comment_json_data}
 _Status Code_: 200
 ```json
 {
-  "id": new_comment_id,
+  "id": comment_id,
   "user_id": author_id,
+  "itype_id": instance_type_id,  # 0 or unspecified means "comment"
+  "i_id": instance_id,
   "content": comment_content,
   "created": comment_create_date,
   "updated": comment_update_date,
