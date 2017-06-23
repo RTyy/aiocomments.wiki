@@ -60,8 +60,8 @@ _Status Code_: 200
   "id": comment_id,
   "user_id": author_id,
   "content": comment_content,
-  "created: comment_create_date,
-  "updated: comment_update_date,
+  "created": comment_create_date,
+  "updated": comment_update_date,
 }
 ```
 
