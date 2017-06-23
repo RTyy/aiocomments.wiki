@@ -59,6 +59,8 @@ _Status Code_: 200
 {
   "id": comment_id,
   "user_id": author_id,
+  "itype_id": instance_type_id,  # 0 or unspecified means "comment"
+  "i_id": instance_id,
   "content": comment_content,
   "created": comment_create_date,
   "updated": comment_update_date,
@@ -99,6 +101,13 @@ curl -i -X POST -H "Content-Type: application/json" -d "{update_comment_json_dat
 _Status Code_: 200
 ```json
 {
+  "id": comment_id,
+  "user_id": author_id,
+  "itype_id": instance_type_id,  # 0 or unspecified means "comment"
+  "i_id": instance_id,
+  "content": comment_content,
+  "created": comment_create_date,
+  "updated": comment_update_date,
 }
 ```
 
