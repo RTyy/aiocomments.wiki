@@ -23,8 +23,8 @@ Server will return a stream of json chunks.
     {
       "id": comment_id,
       "content": comment_content,
-      "create_date": comment_create_date,
-      "update_date": comment_update_date,
+      "created": comment_create_date,
+      "updated": comment_update_date,
     },
     {
       ...
