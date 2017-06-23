@@ -86,7 +86,7 @@ _Status Code_: 400, 403, 404
 ```json
 {
   "user_id": user_id,
-  "content": comment_content,
+  "content": comment_new_content,
 }
 ```
 ```
