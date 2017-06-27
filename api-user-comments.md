@@ -21,7 +21,7 @@ Server will return a stream of json chunks.
 ```json
 [
     {
-      "id": comment_id,
+      "id": 1,  # comment id
       "content": comment_content,
       "created": comment_create_date,
       "updated": comment_update_date,
