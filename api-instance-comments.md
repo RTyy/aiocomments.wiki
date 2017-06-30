@@ -20,8 +20,7 @@ curl -i -X GET http://local.server.com/api/comments/list/{itype_id}/{i_id}/{limi
 **On Success**
 _Status Code_: 200
 ```json
-{
-  "comments": [
+[
     {
       "id": comment_id,
       "user_id": author_id,
@@ -33,7 +32,6 @@ _Status Code_: 200
       ...
     }
   ]
-}
 ```
 
 **On Error**
@@ -62,7 +60,9 @@ curl -i -X GET http://local.server.com/api/comments/stream/tree/{i_id}/{itype_id
 
 **Responses:**  
 Stream response will return stream of chunks with json-styled strings formatted as:
+```
 {"id": 1, ..., "parent_id": null}\n
+```
 
 **On Success**
 _Status Code_: 200
