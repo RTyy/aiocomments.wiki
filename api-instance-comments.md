@@ -124,7 +124,7 @@ _if root is a comment_
       "created": comment_create_date,
       "updated": comment_update_date,
       "parent_id": comment_parent_id,
-  }
+  },
   "comments": [
     {
       "id": comment_id,
@@ -149,7 +149,7 @@ _if root is an instance_
       "id": comment_id,
       "i_id": instance_id,
       "itype_id": instance_type_id,
-  }
+  },
   "comments": [
     {
       "id": comment_id,
