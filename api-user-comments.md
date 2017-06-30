@@ -12,8 +12,10 @@ curl -i -X GET http://local.server.com/api/comments/stream/user/{i_id}/
 ```
 
 **Responses:**
-Stream response will return stream of json chunks formatted as:  
+Stream response will return stream of json chunks formatted as:
+```
 {"id": 1, ..., "parent_id": null}\n
+```
 
 **On Success**  
 _Status Code_: 200  
