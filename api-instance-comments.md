@@ -67,8 +67,7 @@ Stream response will return stream of chunks with json-styled strings formatted 
 **On Success**
 _Status Code_: 200
 ```json
-{
-  "comments": [
+[
     {
       "id": comment_id,
       "i_id": instance_id,
@@ -83,7 +82,6 @@ _Status Code_: 200
       ...
     }
   ]
-}
 ```
 
 **On Error**
@@ -113,9 +111,20 @@ curl -i -X GET http://local.server.com/api/comments/tree/{i_id}/{itype_id}/
 **Responses:**
 
 **On Success**
-_Status Code_: 200
+_Status Code_: 200  
+_if root - is a comment_
 ```json
 {
+  "root": {
+      "id": comment_id,
+      "i_id": instance_id,
+      "itype_id": instance_type_id,
+      "user_id": author_id,
+      "content": comment_content,
+      "created": comment_create_date,
+      "updated": comment_update_date,
+      "parent_id": comment_parent_id,
+  }
   "comments": [
     {
       "id": comment_id,
@@ -131,7 +140,31 @@ _Status Code_: 200
       ...
     }
   ]
-}
+```
+
+_if root - is an instance_
+```json
+{
+  "root": {
+      "id": comment_id,
+      "i_id": instance_id,
+      "itype_id": instance_type_id,
+  }
+  "comments": [
+    {
+      "id": comment_id,
+      "i_id": instance_id,
+      "itype_id": instance_type_id,
+      "user_id": author_id,
+      "content": comment_content,
+      "created": comment_create_date,
+      "updated": comment_update_date,
+      "parent_id": comment_parent_id,
+    },
+    {
+      ...
+    }
+  ]
 ```
 
 **On Error**
