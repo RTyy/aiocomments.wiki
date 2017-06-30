@@ -57,9 +57,12 @@ _Status Code_: 400, 403, 404
 ```
 ```
 curl -i -X GET http://local.server.com/api/comments/tree/{i_id}/{itype_id}/
+curl -i -X GET http://local.server.com/api/comments/stream/tree/{i_id}/{itype_id}/
 ```
 
 **Responses:**
+Stream response will return stream of json chunks formatted as:
+{"id": 1, ..., "parent_id": null}\n
 
 **On Success**
 _Status Code_: 200
@@ -68,22 +71,13 @@ _Status Code_: 200
   "comments": [
     {
       "id": comment_id,
+      "i_id": instance_id,
+      "itype_id": instance_type_id,
       "user_id": author_id,
       "content": comment_content,
       "created": comment_create_date,
       "updated": comment_update_date,
-      "comments": [
-        {
-          "id": comment_id,
-          "user_id": author_id,
-          "content": comment_content,
-          "created": comment_create_date,
-          "updated": comment_update_date,
-          "comments": [
-            ...
-          ],
-        }
-      ],
+      "parent_id": comment_parent_id,
     },
     {
       ...
@@ -125,22 +119,13 @@ _Status Code_: 200
   "comments": [
     {
       "id": comment_id,
+      "i_id": instance_id,
+      "itype_id": instance_type_id,
       "user_id": author_id,
       "content": comment_content,
       "created": comment_create_date,
       "updated": comment_update_date,
-      "comments": [
-        {
-          "id": comment_id,
-          "user_id": author_id,
-          "content": comment_content,
-          "created": comment_create_date,
-          "updated": comment_update_date,
-          "comments": [
-            ...
-          ],
-        }
-      ],
+      "parent_id": comment_parent_id,
     },
     {
       ...
