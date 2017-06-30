@@ -22,9 +22,12 @@ Server will return a stream of json chunks.
 [
     {
       "id": 1,  # comment id
-      "content": comment_content,
-      "created": comment_create_date,
-      "updated": comment_update_date,
+      "i_id": 1, # instance_id,
+      "itype_id": 2,  # instance type id
+      "content": "some content",
+      "created": "2017-06-29T16:09:42.347Z",
+      "updated": "2017-06-29T16:09:42.347Z",
+      "parent_id": null,
     },
     {
       ...
