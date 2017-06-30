@@ -112,7 +112,7 @@ curl -i -X GET http://local.server.com/api/comments/tree/{i_id}/{itype_id}/
 
 **On Success**
 _Status Code_: 200  
-_if root - is a comment_
+_if root is a comment_
 ```json
 {
   "root": {
@@ -142,7 +142,7 @@ _if root - is a comment_
   ]
 ```
 
-_if root - is an instance_
+_if root is an instance_
 ```json
 {
   "root": {
