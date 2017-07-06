@@ -146,7 +146,7 @@ _if root is an instance_
 ```json
 {
   "root": {
-      "id": comment_id,
+      "id": tree_id,
       "i_id": instance_id,
       "itype_id": instance_type_id,
   },
