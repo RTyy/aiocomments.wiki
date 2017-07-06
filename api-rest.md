@@ -22,7 +22,7 @@ _Status Code_: 200
 ```json
 {
   "id": comment_id,
-  "user_id": author_id,
+  "author_id": author_id,
   "itype_id": instance_type_id,  # 0 or unspecified means "comment"
   "i_id": instance_id,
   "content": comment_content,
@@ -60,7 +60,7 @@ _Status Code_: 200
 ```json
 {
   "id": comment_id,
-  "user_id": author_id,
+  "author_id": author_id,
   "itype_id": instance_type_id,  # 0 or unspecified means "comment"
   "i_id": instance_id,
   "content": comment_content,
@@ -104,7 +104,7 @@ _Status Code_: 200
 ```json
 {
   "id": comment_id,
-  "user_id": author_id,
+  "author_id": author_id,
   "itype_id": instance_type_id,  # 0 or unspecified means "comment"
   "i_id": instance_id,
   "content": comment_content,
