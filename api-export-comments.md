@@ -26,9 +26,9 @@ Server will return a stream of json chunks.
       "owner_id": request_owner_id,
       "i_type": instance_type_id,  # could be null if user_id was provided
       "i_id": instance_id,  # could be null if user_id was provided
-      "user_id": author_id, # could be null id i_type and i_id where provided
-      "start_date": beginning of the period,
-      "end_data": ending of the period,
+      "author_id": author_id, # could be null id i_type and i_id where provided
+      "start": beginning of the period,
+      "end": ending of the period,
       "created": request_create_date,
     },
     {
