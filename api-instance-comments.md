@@ -1,6 +1,6 @@
 # Instance Comments
 
-## Get the first level comments for the instance
+## Get first level comments for the instance
 
 **Request:**
 ```
