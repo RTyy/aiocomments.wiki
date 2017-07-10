@@ -61,7 +61,6 @@ _Status Code_: 400, 403, 404
 ```
 ```
 curl -i -X GET "http://localhost:8085/api/comments/download/{format}/?user_id={user_id}&itype_id={itype_id}&i_id={i_id}&author_id={author_id}&start={1234567890123}&end={1234567890123}"
-
 ```
 
 **Responses:**
