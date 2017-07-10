@@ -8,7 +8,6 @@
 ```
 ```
 curl -i -X GET "http://localhost:8085/api/comments/download/requests/{user_id}/"
-
 ```
 
 **Responses:**
