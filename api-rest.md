@@ -12,7 +12,7 @@
 }
 ```
 ```
-curl -i -X PUT -H "Content-Type: application/json" -d "{creat_comment_json_data}" http://local.server.com/api/comment/
+curl -i -X PUT -H "Content-Type: application/json" -d "{creat_comment_json_data}" http://localhost:8085/api/comment/
 ```
 
 **Responses:**
@@ -50,7 +50,7 @@ _Status Code_: 400, 403, 404
   "id": comment_id,
 ```
 ```
-curl -i -X GET http://local.server.com/api/comments/{id}/
+curl -i -X GET http://localhost:8085/api/comments/{id}/
 ```
 
 **Responses:**
@@ -94,7 +94,7 @@ _Status Code_: 400, 403, 404
 }
 ```
 ```
-curl -i -X POST -H "Content-Type: application/json" -d "{update_comment_json_data}" http://local.server.com/api/comment/{id}/
+curl -i -X POST -H "Content-Type: application/json" -d "{update_comment_json_data}" http://localhost:8085/api/comment/{id}/
 ```
 
 **Responses:**
@@ -137,7 +137,7 @@ _Status Code_: 400, 403, 404
 }
 ```
 ```
-curl -i -X DELETE -H "Content-Type: application/json" -d "{delete_comment_json_data}" http://local.server.com/api/comment/{id}/
+curl -i -X DELETE -H "Content-Type: application/json" -d "{delete_comment_json_data}" http://localhost:8085/api/comment/{id}/
 ```
 
 **Responses:**
