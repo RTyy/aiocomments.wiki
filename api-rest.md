@@ -3,12 +3,12 @@
 ## Create Comment
 
 **Request:**
-```json
+```javascript
 {
-  "user_id": user_id,
-  "itype_id": instance_type_id,  # 0 or unspecified means "comment"
-  "i_id": instance_id,
-  "content": comment_content,
+  "user_id": int,  // Author ID
+  "itype_id": int,  // Instance Type ID: 0 or unspecified means "comment"
+  "i_id": int,  // Instance ID
+  "content": text,  // New Comment Text
 }
 ```
 ```
@@ -19,21 +19,21 @@ curl -i -X PUT -H "Content-Type: application/json" -d '{creat_comment_json_data}
 
 **On Success**
 _Status Code_: 200
-```json
+```javascript
 {
-  "id": comment_id,
-  "author_id": author_id,
-  "itype_id": instance_type_id,  # 0 or unspecified means "comment"
-  "i_id": instance_id,
-  "content": comment_content,
-  "created": comment_create_date,
-  "updated": comment_update_date,
+  "id": int,  // Comment's ID
+  "author_id": int,  // Comment's Author ID
+  "itype_id": int,  // Commented's Instance Type ID
+  "i_id": int, // Commented's Instance ID
+  "content": text,  // Comment's Text
+  "created": datetime,  // Comment's Create Date
+  "updated": datetime,  // Comment's latest Updated Date
 }
 ```
 
 **On Error**
 _Status Code_: 400, 403, 404
-```json
+```javascript
 {
   "error": error_title,
   "data_errors": {
@@ -47,7 +47,7 @@ _Status Code_: 400, 403, 404
 
 **Request:**
 ```
-  "id": comment_id,
+"id": int,  // ID of a comment that should be returned
 ```
 ```
 curl -i -X GET "http://localhost:8085/api/comment/{id}/"
@@ -57,21 +57,21 @@ curl -i -X GET "http://localhost:8085/api/comment/{id}/"
 
 **On Success**
 _Status Code_: 200
-```json
+```javascript
 {
-  "id": comment_id,
-  "author_id": author_id,
-  "itype_id": instance_type_id,  # 0 or unspecified means "comment"
-  "i_id": instance_id,
-  "content": comment_content,
-  "created": comment_create_date,
-  "updated": comment_update_date,
+  "id": int,  // Comment's ID
+  "author_id": int,  // Comment's Author ID
+  "itype_id": int,  // Commented's Instance Type ID
+  "i_id": int, // Commented's Instance ID
+  "content": text,  // Comment's Text
+  "created": datetime,  // Comment's Create Date
+  "updated": datetime,  // Comment's latest Updated Date
 }
 ```
 
 **On Error**
 _Status Code_: 400, 403, 404
-```json
+```javascript
 {
   "error": error_title,
   "data_errors": {
@@ -85,12 +85,12 @@ _Status Code_: 400, 403, 404
 
 **Request:**
 ```
-  "id", comment_id,  # id of the comment that should be updated,
+"id": int,  // id of the comment that should be updated
 ```
-```json
+```javascript
 {
-  "user_id": user_id,
-  "content": comment_new_content,
+  "user_id": int,  // Editor ID
+  "content": text,  // Comment's new text
 }
 ```
 ```
@@ -101,21 +101,21 @@ curl -i -X POST -H "Content-Type: application/json" -d '{update_comment_json_dat
 
 **On Success**
 _Status Code_: 200
-```json
+```javascript
 {
-  "id": comment_id,
-  "author_id": author_id,
-  "itype_id": instance_type_id,  # 0 or unspecified means "comment"
-  "i_id": instance_id,
-  "content": comment_content,
-  "created": comment_create_date,
-  "updated": comment_update_date,
+  "id": int,  // Comment's ID
+  "author_id": int,  // Comment's Author ID
+  "itype_id": int,  // Commented's Instance Type ID
+  "i_id": int, // Commented's Instance ID
+  "content": text,  // Comment's Text
+  "created": datetime,  // Comment's Create Date
+  "updated": datetime,  // Comment's latest Updated Date
 }
 ```
 
 **On Error**
 _Status Code_: 400, 403, 404
-```json
+```javascript
 {
   "error": error_title,
   "data_errors": {
@@ -128,12 +128,12 @@ _Status Code_: 400, 403, 404
 # Delete Comment
 
 **Request:**
+```javascript
+"id": int,  // id of the comment that should be updated,
 ```
-  "id", comment_id,  # id of the comment that should be updated,
-```
-```json
+```javascript
 {
-  "user_id": user_id,
+  "user_id": int,  // User ID
 }
 ```
 ```
@@ -144,14 +144,14 @@ curl -i -X DELETE -H "Content-Type: application/json" -d '{delete_comment_json_d
 
 **On Success**
 _Status Code_: 200
-```json
+```javascript
 {
 }
 ```
 
 **On Error**
 _Status Code_: 400, 403, 404
-```json
+```javascript
 {
   "error": error_title,
   "data_errors": {
